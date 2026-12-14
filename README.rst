@@ -1,3 +1,10 @@
+## Migration notice
+
+This repository has moved to Codeberg. 
+
+<https://codeberg.org/KBNLresearch/magic-file-java-6>
+
+
 Experimental Java binding for `libmagic <http://linux.die.net/man/3/libmagic>`_ `file <http://manpages.ubuntu.com/manpages/lucid/en/man1/file.1.html>`_ characterisation
 ======================
 
